@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="손명기의 포트폴리오 — 순수 HTML, CSS, JavaScript로 만든 반응형 자기소개 웹페이지">
+  <meta name="color-scheme" content="light dark">
+  <title>손명기 | 포트폴리오</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <a class="logo" href="#hero">손명기<span class="logo-dot">.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li><a class="nav-link" href="#footer">Footer</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <button class="icon-btn theme-toggle" type="button" aria-label="다크 모드로 전환" aria-pressed="false">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero: 인사말과 CTA 버튼 -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="hero-hello reveal">안녕하세요!</p>
+        <h1 class="hero-title reveal" id="hero-title">저는 <strong>손명기</strong>입니다.</h1>
+        <p class="hero-role reveal">
+          <span class="visually-hidden">웹 프론트엔드와 AI 에이전트 도구를 공부하는 개발자</span>
+          <span class="typing" aria-hidden="true">웹 프론트엔드를 배우는 개발자</span><span class="typing-cursor" aria-hidden="true"></span>
+        </p>
+        <p class="hero-desc reveal">사용자 이벤트가 상태를 바꾸고, 상태가 화면을 바꾸는 흐름을 직접 손으로 만들며 배우고 있습니다.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+          <a class="btn btn-outline" href="#contact">연락하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About: 자기소개와 프로필 이미지 -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="about-title">About Me</h2>
+        <div class="about-content">
+          <figure class="about-photo reveal">
+            <img src="images/profile.svg" width="240" height="240" alt="손명기 프로필 일러스트: 파란 원 배경에 사람의 머리와 어깨 실루엣">
+          </figure>
+          <div class="about-text reveal">
+            <p>Codyssey AI/SW 과정에서 웹과 소프트웨어의 기초를 다지고 있는 손명기입니다. 여러 AI 모델과 함께 일하는 대화창, 개인 NAS와 Docker로 꾸린 개발 환경처럼 <strong>제가 매일 쓰는 도구를 직접 만드는 일</strong>을 좋아합니다.</p>
+            <p>이 페이지는 React를 배우기 전에 DOM 조작, 이벤트, 비동기 처리를 프레임워크 없이 손으로 익히려고 만들었습니다. 다크 모드, 메뉴, 프로젝트 목록, 문의 폼이 모두 <em>이벤트 → 상태 변경 → 화면 업데이트</em> 순서로 동작합니다.</p>
+            <ul class="about-facts">
+              <li><span class="fact-label">관심 분야</span> AI 에이전트 도구, 웹 프론트엔드, 개발 환경 자동화</li>
+              <li><span class="fact-label">지금 배우는 것</span> 순수 JavaScript의 DOM과 비동기 처리, 다음은 React</li>
+              <li><span class="fact-label">GitHub</span> <a href="https://github.com/timmy51840" target="_blank" rel="noopener noreferrer">timmy51840</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills: 기술 스택 -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="skills-title">Skills</h2>
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <h3>Frontend</h3>
+            <ul class="skill-list">
+              <li>HTML5 (시맨틱 마크업)</li>
+              <li>CSS3 (Flexbox, Grid, 변수)</li>
+              <li>JavaScript (ES6+)</li>
+              <li>반응형 웹 디자인</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Backend &amp; Language</h3>
+            <ul class="skill-list">
+              <li>Node.js</li>
+              <li>Python</li>
+              <li>REST API 연동</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Tools &amp; Infra</h3>
+            <ul class="skill-list">
+              <li>Git / GitHub</li>
+              <li>Docker</li>
+              <li>Linux (WSL2 Ubuntu)</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects: GitHub API로 저장소 목록을 동적으로 렌더링 -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="projects-title">Projects</h2>
+        <p class="section-lead reveal">GitHub에서 불러온 <a href="https://github.com/timmy51840" target="_blank" rel="noopener noreferrer">timmy51840</a>의 공개 저장소입니다.</p>
+
+        <div class="project-filters" id="project-filters" role="group" aria-label="언어별 필터" hidden></div>
+        <div class="projects-status" id="projects-status" role="status" aria-live="polite"></div>
+        <div class="projects-grid" id="projects-grid" aria-busy="false"></div>
+      </div>
+    </section>
+
+    <!-- Contact: 문의 폼 -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="contact-title">Contact</h2>
+        <p class="section-lead reveal">궁금한 점이나 함께 하고 싶은 일이 있다면 남겨 주세요.</p>
+
+        <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xzegrbed" method="post" novalidate>
+          <div class="form-field">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="홍길동" aria-describedby="name-error" required>
+            <p class="field-error" id="name-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" aria-describedby="email-error" required>
+            <p class="field-error" id="email-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" placeholder="10자 이상 입력해 주세요." aria-describedby="message-error message-count" required></textarea>
+            <div class="field-meta">
+              <p class="field-error" id="message-error"></p>
+              <p class="char-count" id="message-count">0자</p>
+            </div>
+          </div>
+          <p class="contact-notice" id="contact-notice">보내기를 누르면 이름, 이메일, 메시지가 Formspree를 통해 전달됩니다.</p>
+          <button class="btn btn-primary btn-block" type="submit" disabled>보내기</button>
+          <p class="form-success" id="form-success" role="status" aria-live="polite" hidden></p>
+          <p class="field-error" id="form-error" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: 저작권과 소셜 링크 -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> 손명기. All rights reserved.</p>
+      <ul class="social-links">
+        <li><a href="https://github.com/timmy51840" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://github.com/timmy51840/Codyssey_1-1" target="_blank" rel="noopener noreferrer">이 사이트의 소스 코드</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="scroll-top" type="button" aria-label="맨 위로 이동">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</body>
+</html>
